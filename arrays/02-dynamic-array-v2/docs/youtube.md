@@ -38,7 +38,7 @@ CHAPTERS
 07:26 Thanks for Watching
 
 SOURCE CODE, WRITTEN NOTES AND AN INTERACTIVE ANIMATION
-https://github.com/jk-boot-up/datastructures/tree/main/dsa-c/arrays/02-dynamic-array-v2
+https://github.com/jk-boot-up/datastructures-c/tree/main/arrays/02-dynamic-array-v2
 
 WHAT YOU NEED FIRST
 C basics: variables, loops, functions, structs and pointers. No data-structures knowledge is assumed; START-HERE.md in the repository explains memory, pointers and counting steps.

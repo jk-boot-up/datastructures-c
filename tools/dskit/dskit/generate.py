@@ -269,7 +269,7 @@ def readme(d, pdir):
             "| [Cheat sheet](docs/cheat-sheet.md) | the whole structure on one page |",
             "| [Exercises and answers](docs/exercises.md) | practice, easy to harder |",
             "| [Session guide](docs/session.md) | a one-hour lesson |",
-            "| [Specification](docs/spec.md) | what this project must be true of |", ""]
+            ""]
     for name, heading in (("architecture-diagram", "How the pieces fit"),
                           ("class-diagram", "The types and functions"),
                           ("data-flow-diagram", "How the data moves"),

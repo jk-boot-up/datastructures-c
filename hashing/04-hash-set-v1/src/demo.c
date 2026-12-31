@@ -41,7 +41,7 @@ static void ask(const HashSet *names, const char *name) {
     printf("  contains %s: %s, after %d comparison%s\n", name, contains(names, name) ? "yes" : "no", n, n == 1 ? "" : "s");
 }
 
-static void costs(const char *what, const HashSet *names, const char asked[][21], int n) {
+static void costs(const char *what, const HashSet *names, char asked[][21], int n) {
     static long looks[1024];
     for (int i = 0; i < n; i++) {
         looks[i] = comparisons(names, asked[i]);

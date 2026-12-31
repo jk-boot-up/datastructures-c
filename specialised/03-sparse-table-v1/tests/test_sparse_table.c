@@ -6,7 +6,8 @@
 
 static void one_day_is_the_coldest_of_itself(void) {
     SparseTable table;
-    CHECK_INT(create(&table, (int[]) {7}, 1), STATUS_OK);
+    const int one_day[] = {7};          /* the table keeps a pointer to the days, so they have to live as long as it does */
+    CHECK_INT(create(&table, one_day, 1), STATUS_OK);
     CHECK_INT(coldest_day(&table, 0, 0), 0);
     CHECK_INT(table.rows, 1);
     destroy(&table);

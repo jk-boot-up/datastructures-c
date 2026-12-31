@@ -45,7 +45,7 @@ static const char *driver_of(const HashTable *park, const char *plate) {
 }
 
 /** What n searches cost, for plates that are there or not: each plate is a row of the table. */
-static void costs(const char *what, const HashTable *park, const char plates[][21], int n) {
+static void costs(const char *what, const HashTable *park, char plates[][21], int n) {
     static long looks[2048];
     for (int i = 0; i < n; i++) {
         looks[i] = bays_looked_at(park, plates[i]);

@@ -2,7 +2,7 @@
 
 A teaching course: every classic data structure as its own small C17 project with a
 Makefile, built from scratch, explained for beginners, with a narrated video and an
-interactive animation. It is the C edition of the Java course in `../dsa-gradle-java`, with the
+interactive animation. It is the C edition of the [Java course](https://github.com/jk-boot-up/datastructures-java), with the
 same catalogue, the same teaching standard and the same variants, and everything lives inside
 this folder.
 

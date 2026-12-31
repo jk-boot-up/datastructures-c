@@ -7,7 +7,7 @@ Working notes for continuing the C course across sessions. The plan and every st
 ## How to build
 
 ```bash
-cd /Users/jk/gitbase/datastructures/dsa-c
+cd /Users/jk/gitbase/datastructures-c
 tools/dskit/dskit.sh next                     # the next catalogue entry with no project yet
 tools/dskit/dskit.sh scaffold <slug> <module>  # Makefile, src/, tests/ (check harness), video/
 tools/dskit/dskit.sh build <slug>             # docs, make test + make run, thumbnail, video, animation, index
@@ -32,13 +32,11 @@ tests/expected-output.txt` (use `ulimit -s 8192` first for recursive projects), 
 
 ## Status
 
-The code, tests, narrated animations and documents of all 156 projects are ready, in the Java, C++ and C courses
-together. [index.md](index.md) shows what each project has. Seven array projects have a hand-written `ds.toml` with more
-documents and a video. The documents of all others are made by `tools/animkit/animkit.sh guides <slug>` at the top of the
-repository, from the comments in the code, the story of the animation and what the demo prints.
+The code, tests, narrated animations and documents of all 156 projects are ready. [index.md](index.md) shows what each project has. Seven array projects have a hand-written `ds.toml` with more
+documents and a video. The documents of all others are made by `tools/animkit/animkit.sh guides <slug>`, from the comments in the code, the story of the animation and what the demo prints.
 
 Every project also has a narrated animation, `docs/animation.html`, with an audio switch and light, medium and dark
-themes. They are made for all three courses at once by `tools/animkit` at the top of the repository:
+themes. They are made by `tools/animkit`:
 `tools/animkit/animkit.sh build <slug>` writes the pages and the voice, `pages` only the pages, and `check` looks at
 every page. The words and pictures of a structure are in `tools/animkit/stories/<slug>.py`. The voice clips are not committed;
 `build` makes them again.
